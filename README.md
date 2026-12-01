@@ -1,6 +1,9 @@
 <p align="center">
-<img center width="32" height="32" alt="twitter-badge-32px" src="https://github.com/user-attachments/assets/ba1d5a8f-e36b-492a-8ad1-d0658e6de1b5" />  
-<div align="center">Twitter / X Get back old twitter colors - script for Tampermonkey / Violentmonkey.</div>
+<img  width="28" align="middle" alt="twitter-badge-32px" src="https://github.com/user-attachments/assets/ba1d5a8f-e36b-492a-8ad1-d0658e6de1b5" />  
+<img  width="24" align="middle" alt="tampermonkey-dark" src="https://github.com/user-attachments/assets/4a24514a-9edd-4aa5-b9e5-3d18a91087f5" />
+<img  width="32" align="middle" src="https://github.com/user-attachments/assets/ab2b3af4-fb91-4aa7-840d-4a46323fe31a" />
+<img  width="32" align="middle" alt="scriptcat" src="https://github.com/user-attachments/assets/60627a56-d76f-46e6-ac41-cfd0c1a29729" />
+<div align="center">Twitter / X - Get back old twitter colors - script for Tampermonkey, Violentmonkey and others.</div>
 </p>
 
 ### Preview
